@@ -371,7 +371,10 @@ footer {
 }
 
 /* links on both pages: author, other apps, feedback */
+/* same width and side padding as main, so the links line up with it */
 .site-links {
+    max-width: 1500px;
+    margin: 16px auto 0;
     padding: 0 16px 16px;
 }
 
