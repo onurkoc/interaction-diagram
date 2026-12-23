@@ -9,6 +9,8 @@
   Cache-Control: no-cache
 /index.html
   Cache-Control: no-cache
+/404.html
+  Cache-Control: no-cache
 /og.png
   Cache-Control: no-cache
 /:file.js
